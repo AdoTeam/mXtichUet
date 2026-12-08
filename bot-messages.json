@@ -1,0 +1,301 @@
+{
+  "_note": "Botun söyleyeceği her şey burada. Listelerden (köşeli parantez) rastgele biri seçilir; istediğin kadar satır ekle/sil. {name}, {game}, {amount} yazdığın yerlere bot otomatik değer koyar. Yeni dil eklemek için 'languages' listesine ekle + 'texts' içine aynı anahtarlarla bir blok kopyala. Eksik bir anahtar olursa bot İngilizceye döner.",
+
+  "settings": {
+    "idleMinSeconds": 14,
+    "idleMaxSeconds": 28,
+    "typeSpeedMs": 22,
+    "bubbleMinMs": 4200,
+    "msPerChar": 55,
+    "hurtCooldownMs": 900,
+    "hurtImpactSpeed": 520,
+    "throwSpeed": 700,
+    "pageMessageCooldownSeconds": 20
+  },
+
+  "languages": [
+    { "code": "en", "label": "Eng" },
+    { "code": "tr", "label": "Tur" },
+    { "code": "ru", "label": "Rus" },
+    { "code": "de", "label": "Ger" }
+  ],
+
+  "sprites": {
+    "_note": "Robot resimleri (index.html'e göre yol). Boş bırakılan poz için botun kendi SVG çizimi kullanılır. hurt boşsa idle resmi kullanılır.",
+    "idle": "idle.png",
+    "wave": "wave.png",
+    "joy": "joy.png",
+    "think": "think.png",
+    "hurt": ""
+  },
+
+  "texts": {
+    "en": {
+      "askLanguage": "Hi! I'm Metich Bot 👋 Which language would you like?",
+      "langSet": "Great! I'll speak English from now on. 😊",
+      "welcome": [
+        "Hey {name}! Good to see you. Tap me anytime if you need help!",
+        "Welcome back, {name}! 🎉"
+      ],
+      "random": [
+        "Psst… did you claim your Daily Reward today? 🎁",
+        "You get one free spin of the wheel every day. Don't forget it! 🎡",
+        "Tip: grab me and drag me anywhere on the screen!",
+        "Try throwing me. I dare you. 😏",
+        "M Cash is virtual platform credit, so just play for fun and stay relaxed!",
+        "Need a break? Stretch your legs and drink some water 💧",
+        "Got questions? Check the Rules & Legal Info page.",
+        "Fun fact: robots never get tired. Humans do, so take breaks! 😴",
+        "Tap on me for quick shortcuts.",
+        "Fruit Master is waiting for you in the Games tab 🍒"
+      ],
+      "game": [
+        "Good luck! I'm cheering for you 🎉",
+        "Tap me if you want to leave the game.",
+        "Take it easy and have fun!",
+        "I'll float around here if you need me 🤖",
+        "Want to play with friends? Share your room link with them!"
+      ],
+      "gameStart": [
+        "Let's go! {game} is starting 🚀",
+        "Have fun in {game}! 🎮",
+        "Good luck in {game}!"
+      ],
+      "gameEnd": [
+        "Welcome back! Want to pick another game? 🎮",
+        "Hope you had fun! 😄"
+      ],
+      "hurt": [
+        "Auchh! 😵",
+        "Ouch! That hurt!",
+        "Aaah! Be gentle!",
+        "Auchh, my circuits! ⚡",
+        "Hey! Watch it!"
+      ],
+      "thrown": ["Wheeeee! 🚀", "Ahhh, I'm flying!", "Whoaaa!"],
+      "poked": [
+        "Okay okay, stop poking me! 😆",
+        "Hey! I'm not a button… well, kind of. 🤖"
+      ],
+      "exitQuestion": "Do you want to exit?",
+      "exit": "Exit",
+      "stay": "Stay",
+      "stayReply": ["Yay, let's keep playing! 🎮", "Awesome, good luck! 🍀"],
+      "menuTitle": ["How can I help you? 😊", "Where to? 🚀"],
+      "menuGames": "Games",
+      "menuReward": "Daily Reward",
+      "menuLanguage": "Language",
+      "reward": [
+        "+{amount} M Cash! Nice one! 🎉",
+        "Cha-ching! +{amount} M Cash 💰"
+      ],
+      "pages": {
+        "menu": ["You're on the main menu. Have a look around! 👀"],
+        "games": ["Pick a game and have fun! 🎮", "Swipe the cards to see all games."],
+        "reward": ["Claim your daily reward and spin the wheel! 🎁"],
+        "rules": ["It's good to read the rules once. Fair play matters! ⚖️"],
+        "account": ["This is your profile. Looking good, {name}! ✨"]
+      }
+    },
+
+    "tr": {
+      "askLanguage": "Selam! Ben Metich Bot 👋 Hangi dili seçmek istersin?",
+      "langSet": "Harika! Bundan sonra Türkçe konuşacağım. 😊",
+      "welcome": [
+        "Selam {name}! Seni görmek güzel. Yardım lazım olursa bana tıkla!",
+        "Tekrar hoş geldin {name}! 🎉"
+      ],
+      "random": [
+        "Psst… bugünkü günlük ödülünü aldın mı? 🎁",
+        "Her gün bir kere ücretsiz çark çevirebilirsin. Unutma! 🎡",
+        "İpucu: Beni tutup ekranda istediğin yere sürükleyebilirsin!",
+        "Beni fırlatmayı dene. Cesaretin varsa… 😏",
+        "M Cash platformun sanal kredisidir, keyfine bak, rahat oyna!",
+        "Mola ver, biraz su iç 💧",
+        "Sorun olursa Rules & Legal Info sayfasına bakabilirsin.",
+        "Bilgi: Robotlar yorulmaz ama insanlar yorulur, mola vermeyi unutma! 😴",
+        "Kısayollar için bana dokun.",
+        "Fruit Master seni Games sekmesinde bekliyor 🍒"
+      ],
+      "game": [
+        "Bol şans! Senin için tezahürat yapıyorum 🎉",
+        "Oyundan çıkmak istersen bana dokun.",
+        "Rahat ol, keyfine bak!",
+        "Ben burada süzülüyorum, lazım olursam çağır 🤖",
+        "Arkadaşlarınla oynamak istersen oda linkini onlara gönder!"
+      ],
+      "gameStart": [
+        "Hadi başlayalım! {game} açılıyor 🚀",
+        "{game} oyununda iyi eğlenceler! 🎮",
+        "{game} için bol şans!"
+      ],
+      "gameEnd": [
+        "Tekrar hoş geldin! Başka oyun seçelim mi? 🎮",
+        "Umarım eğlenmişsindir! 😄"
+      ],
+      "hurt": [
+        "Auchh! 😵",
+        "Of! Canım yandı!",
+        "Aaah! Yavaş ol biraz!",
+        "Devrelerim! Auchh ⚡",
+        "Hey! Dikkat et!"
+      ],
+      "thrown": ["Vuuuuu! 🚀", "Uçuyorum aaaa!", "Vayyy!"],
+      "poked": [
+        "Tamam tamam, dürtmeyi bırak! 😆",
+        "Hey! Ben düğme değilim… yani bir nevi. 🤖"
+      ],
+      "exitQuestion": "Çıkmak istiyor musun?",
+      "exit": "Çıkış",
+      "stay": "Kal",
+      "stayReply": ["Yaşasın, oynamaya devam! 🎮", "Süper, bol şans! 🍀"],
+      "menuTitle": ["Nasıl yardımcı olabilirim? 😊", "Nereye gidiyoruz? 🚀"],
+      "menuGames": "Oyunlar",
+      "menuReward": "Günlük Ödül",
+      "menuLanguage": "Dil",
+      "reward": [
+        "+{amount} M Cash! Harika! 🎉",
+        "Şıngır şıngır! +{amount} M Cash 💰"
+      ],
+      "pages": {
+        "menu": ["Ana menüdesin. Etrafa bir göz at! 👀"],
+        "games": ["Bir oyun seç ve eğlen! 🎮", "Tüm oyunları görmek için kartları kaydır."],
+        "reward": ["Günlük ödülünü al ve çarkı çevir! 🎁"],
+        "rules": ["Kuralları bir kez okumak iyidir. Adil oyun önemli! ⚖️"],
+        "account": ["Burası profilin. Harika görünüyor {name}! ✨"]
+      }
+    },
+
+    "ru": {
+      "askLanguage": "Привет! Я Metich Bot 👋 Какой язык вы хотите выбрать?",
+      "langSet": "Отлично! Теперь я буду говорить по-русски. 😊",
+      "welcome": [
+        "Привет, {name}! Рад тебя видеть. Нажми на меня, если нужна помощь!",
+        "С возвращением, {name}! 🎉"
+      ],
+      "random": [
+        "Псс… ты уже забрал ежедневную награду? 🎁",
+        "Раз в день можно бесплатно покрутить колесо. Не забудь! 🎡",
+        "Совет: схвати меня и перетащи куда угодно!",
+        "Попробуй меня бросить. Слабо? 😏",
+        "M Cash — это виртуальные баллы платформы, так что играй для удовольствия!",
+        "Сделай перерыв и выпей воды 💧",
+        "Если есть вопросы, загляни в раздел Rules & Legal Info.",
+        "Fruit Master ждёт тебя во вкладке Games 🍒",
+        "Нажми на меня для быстрых ссылок."
+      ],
+      "game": [
+        "Удачи! Я болею за тебя 🎉",
+        "Нажми на меня, если захочешь выйти из игры.",
+        "Не спеши и получай удовольствие!",
+        "Я буду парить здесь, зови, если что 🤖"
+      ],
+      "gameStart": [
+        "Поехали! Запускаю {game} 🚀",
+        "Приятной игры в {game}! 🎮",
+        "Удачи в {game}!"
+      ],
+      "gameEnd": [
+        "С возвращением! Выберем другую игру? 🎮",
+        "Надеюсь, было весело! 😄"
+      ],
+      "hurt": [
+        "Ауч! 😵",
+        "Ой, больно!",
+        "Аааа! Полегче!",
+        "Мои схемы! Ауч ⚡",
+        "Эй! Осторожнее!"
+      ],
+      "thrown": ["Уиииии! 🚀", "Лечуууу!", "Вооой!"],
+      "poked": [
+        "Ладно-ладно, хватит тыкать! 😆",
+        "Эй! Я не кнопка… ну, почти. 🤖"
+      ],
+      "exitQuestion": "Хочешь выйти?",
+      "exit": "Выход",
+      "stay": "Остаться",
+      "stayReply": ["Ура, играем дальше! 🎮", "Круто, удачи! 🍀"],
+      "menuTitle": ["Чем могу помочь? 😊", "Куда отправимся? 🚀"],
+      "menuGames": "Игры",
+      "menuReward": "Награда",
+      "menuLanguage": "Язык",
+      "reward": [
+        "+{amount} M Cash! Отлично! 🎉",
+        "Дзынь! +{amount} M Cash 💰"
+      ],
+      "pages": {
+        "menu": ["Ты в главном меню. Осмотрись! 👀"],
+        "games": ["Выбери игру и получай удовольствие! 🎮", "Листай карточки, чтобы увидеть все игры."],
+        "reward": ["Забирай награду и крути колесо! 🎁"],
+        "rules": ["Правила стоит прочитать один раз. Честная игра важна! ⚖️"],
+        "account": ["Это твой профиль. Отлично выглядит, {name}! ✨"]
+      }
+    },
+
+    "de": {
+      "askLanguage": "Hallo! Ich bin Metich Bot 👋 Welche Sprache möchtest du?",
+      "langSet": "Super! Ab jetzt spreche ich Deutsch. 😊",
+      "welcome": [
+        "Hey {name}! Schön, dich zu sehen. Tippe mich an, wenn du Hilfe brauchst!",
+        "Willkommen zurück, {name}! 🎉"
+      ],
+      "random": [
+        "Psst… hast du heute schon deine Tagesbelohnung geholt? 🎁",
+        "Einmal am Tag darfst du kostenlos am Rad drehen. Nicht vergessen! 🎡",
+        "Tipp: Schnapp mich und zieh mich überallhin!",
+        "Versuch mal, mich zu werfen. Trau dich! 😏",
+        "M Cash ist virtuelles Plattform-Guthaben – spiel zum Spaß und bleib entspannt!",
+        "Mach eine Pause und trink einen Schluck Wasser 💧",
+        "Bei Fragen schau auf der Seite Rules & Legal Info vorbei.",
+        "Fruit Master wartet im Tab Games auf dich 🍒",
+        "Tippe mich an für schnelle Abkürzungen."
+      ],
+      "game": [
+        "Viel Glück! Ich drücke dir die Daumen 🎉",
+        "Tippe mich an, wenn du das Spiel verlassen willst.",
+        "Nimm's gelassen und hab Spaß!",
+        "Ich schwebe hier, falls du mich brauchst 🤖"
+      ],
+      "gameStart": [
+        "Los geht's! {game} startet 🚀",
+        "Viel Spaß bei {game}! 🎮",
+        "Viel Glück bei {game}!"
+      ],
+      "gameEnd": [
+        "Willkommen zurück! Noch ein Spiel? 🎮",
+        "Ich hoffe, es hat Spaß gemacht! 😄"
+      ],
+      "hurt": [
+        "Auaa! 😵",
+        "Autsch! Das tat weh!",
+        "Aaah! Sei sanft!",
+        "Meine Schaltkreise! Auaa ⚡",
+        "Hey! Pass auf!"
+      ],
+      "thrown": ["Wiiiiie! 🚀", "Ich fliiiiege!", "Whoaaa!"],
+      "poked": [
+        "Ok, ok, hör auf zu stupsen! 😆",
+        "Hey! Ich bin kein Knopf… na ja, fast. 🤖"
+      ],
+      "exitQuestion": "Möchtest du das Spiel verlassen?",
+      "exit": "Beenden",
+      "stay": "Bleiben",
+      "stayReply": ["Jippie, weiterspielen! 🎮", "Super, viel Glück! 🍀"],
+      "menuTitle": ["Wie kann ich helfen? 😊", "Wohin soll's gehen? 🚀"],
+      "menuGames": "Spiele",
+      "menuReward": "Tagesbelohnung",
+      "menuLanguage": "Sprache",
+      "reward": [
+        "+{amount} M Cash! Stark! 🎉",
+        "Pling! +{amount} M Cash 💰"
+      ],
+      "pages": {
+        "menu": ["Du bist im Hauptmenü. Schau dich um! 👀"],
+        "games": ["Such dir ein Spiel aus und hab Spaß! 🎮", "Wische durch die Karten, um alle Spiele zu sehen."],
+        "reward": ["Hol dir deine Belohnung und dreh das Rad! 🎁"],
+        "rules": ["Die Regeln einmal zu lesen lohnt sich. Fair Play zählt! ⚖️"],
+        "account": ["Das ist dein Profil. Sieht gut aus, {name}! ✨"]
+      }
+    }
+  }
+}

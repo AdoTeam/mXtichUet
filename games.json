@@ -1,0 +1,52 @@
+{
+  "games": [
+    {
+      "id": "fruitmaster",
+      "name": "Candy Fruits",
+      "html": "CandyFruits.html",
+      "image": "candyfruits.png"
+    },
+    {
+      "id": "spinner",
+      "name": "SPINNER MAX",
+      "html": "game2.html",
+      "image": "spinner.png"
+    },
+    {
+      "id": "png3",
+      "name": "png3",
+      "html": null,
+      "image": "png3.png"
+    },
+    {
+      "id": "png4",
+      "name": "png4",
+      "html": null,
+      "image": "png4.png"
+    },
+    {
+      "id": "png5",
+      "name": "png5",
+      "html": null,
+      "image": "png5.png"
+    },
+    {
+      "id": "png6",
+      "name": "png6",
+      "html": null,
+      "image": "png6.png"
+    },
+    {
+      "id": "png7",
+      "name": "png7",
+      "html": null,
+      "image": "png7.png"
+    },
+    {
+      "id": "png8",
+      "name": "png8",
+      "html": null,
+      "image": "png8.png"
+    }
+  ]
+}
