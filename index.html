@@ -128,7 +128,8 @@
 
   <!-- 2. LOGIN & REGISTER SCREEN -->
   <section id="auth-screen" class="hidden min-h-screen w-full flex-col lg:flex-row screen-transition opacity-0">
-    <div class="w-full lg:w-[60%] bg-gradient-to-br from-[#1f060c] via-[#120407] to-[#0a0305] border-b lg:border-b-0 lg:border-r border-rose-500/20 p-6 sm:p-10 lg:p-14 flex flex-col justify-between relative overflow-hidden">
+    <!-- Sol tanıtım paneli sadece PC'de (lg ve üzeri) görünür -->
+    <div class="hidden lg:flex w-full lg:w-[60%] bg-gradient-to-br from-[#1f060c] via-[#120407] to-[#0a0305] border-b lg:border-b-0 lg:border-r border-rose-500/20 p-6 sm:p-10 lg:p-14 flex-col justify-between relative overflow-hidden">
       <div class="absolute -top-24 -left-24 w-80 h-80 bg-rose-600/20 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute bottom-10 right-10 w-96 h-96 bg-red-800/15 rounded-full blur-3xl pointer-events-none"></div>
 
@@ -187,7 +188,7 @@
       </div>
     </div>
 
-    <div class="w-full lg:w-[40%] bg-[#0d0306] p-6 sm:p-10 lg:p-12 flex items-center justify-center">
+    <div class="w-full flex-1 lg:w-[40%] bg-[#0d0306] p-6 sm:p-10 lg:p-12 flex items-center justify-center">
       <div class="w-full max-w-md bg-[#16060a] border border-rose-500/25 rounded-2xl p-6 sm:p-8 shadow-crimson-glow">
         <div class="grid grid-cols-2 gap-2 p-1.5 bg-[#0b0204] rounded-xl border border-rose-500/15 mb-6">
           <button type="button" id="tab-login" onclick="switchAuthTab('login')"
@@ -774,32 +775,25 @@
         const card = document.createElement('button');
         card.type = 'button';
         card.onclick = () => openGameDetail(game, idx + 1);
-        card.className = 'snap-center shrink-0 w-40 h-48 sm:w-48 sm:h-56 rounded-2xl bg-gradient-to-b from-[#1d070d] to-[#110306] border border-rose-500/25 hover:border-rose-400 hover:-translate-y-1.5 hover:shadow-crimson-glow transition-all duration-300 p-4 flex flex-col items-center justify-between group focus:outline-none';
+        card.className = 'game-thumb snap-center shrink-0 relative w-40 h-48 sm:w-48 sm:h-56 rounded-2xl bg-[#110306] border border-rose-500/25 hover:border-rose-400 hover:-translate-y-1.5 hover:shadow-crimson-glow transition-all duration-300 overflow-hidden flex items-center justify-center group focus:outline-none';
 
-        card.innerHTML = `
-          <div class="game-thumb relative w-full flex-1 rounded-xl border-2 border-dashed border-rose-500/30 group-hover:border-rose-400/70 bg-[#0b0204]/90 flex items-center justify-center transition overflow-hidden">
-            <span class="game-thumb-label text-sm sm:text-base font-bold tracking-wider text-rose-300/45 group-hover:text-rose-300 transition select-none px-2 text-center"></span>
-          </div>
-          <div class="w-full pt-3 flex items-center justify-between text-xs">
-            <span class="game-name font-semibold text-rose-100/90 group-hover:text-white truncate"></span>
-            <span class="text-rose-400 opacity-0 group-hover:opacity-100 transition shrink-0">Play &rarr;</span>
-          </div>
-        `;
-
-        // İsimler textContent ile yazılır (games.json'dan gelen metin HTML olarak yorumlanmaz)
         const gameName = game.name || game.id;
-        card.querySelector('.game-thumb-label').textContent = gameName;
-        card.querySelector('.game-name').textContent = gameName;
+        card.setAttribute('aria-label', gameName);
 
-        // games.json'da image varsa göster; dosya yoksa yazılı yer tutucu kalır
+        const placeholder = document.createElement('span');
+        placeholder.className = 'game-thumb-label text-sm sm:text-base font-bold tracking-wider text-rose-300/45 group-hover:text-rose-300 transition select-none px-2 text-center';
+        placeholder.textContent = gameName;
+        card.appendChild(placeholder);
+
+        // games.json'da image varsa sadece resim görünür; dosya yoksa yer tutucu kalır
         if (game.image) {
           const img = new Image();
           img.alt = gameName;
           img.draggable = false;
           img.className = 'absolute inset-0 w-full h-full object-cover';
           img.onload = () => {
-            card.querySelector('.game-thumb-label').classList.add('hidden');
-            card.querySelector('.game-thumb').appendChild(img);
+            placeholder.classList.add('hidden');
+            card.appendChild(img);
           };
           img.src = game.image;
         }
