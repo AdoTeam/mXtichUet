@@ -775,13 +775,13 @@
         const card = document.createElement('button');
         card.type = 'button';
         card.onclick = () => openGameDetail(game, idx + 1);
-        card.className = 'game-thumb snap-center shrink-0 relative w-40 h-48 sm:w-48 sm:h-56 rounded-2xl bg-[#110306] border border-rose-500/25 hover:border-rose-400 hover:-translate-y-1.5 hover:shadow-crimson-glow transition-all duration-300 overflow-hidden flex items-center justify-center group focus:outline-none';
+        card.className = 'game-thumb snap-center shrink-0 relative w-48 h-60 sm:w-56 sm:h-72 rounded-2xl bg-transparent overflow-hidden flex items-center justify-center focus:outline-none';
 
         const gameName = game.name || game.id;
         card.setAttribute('aria-label', gameName);
 
         const placeholder = document.createElement('span');
-        placeholder.className = 'game-thumb-label text-sm sm:text-base font-bold tracking-wider text-rose-300/45 group-hover:text-rose-300 transition select-none px-2 text-center';
+        placeholder.className = 'game-thumb-label text-sm sm:text-base font-bold tracking-wider text-rose-300/45 select-none px-2 text-center';
         placeholder.textContent = gameName;
         card.appendChild(placeholder);
 
